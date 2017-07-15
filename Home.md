@@ -4,7 +4,7 @@
 
 The intention is to provide a very basic cross-platform <a href="http://www.aes.org/publications/standards/search.cfm?docID=96" target="_blank">AES67</a>- and <a href="http://www.aes.org/standards/blog/2016/1/aes70-open-control-architecture-160102" target="_blank">AES70</a> implementation for educational purposes.
 
-It will allow you to produce and/or consume AES67-compliant network audio streams on Linux, OSX & Windows operating systems. Discovery and control of network devices will be implemented according to AES70.
+It will allow you to produce and/or consume AES67-compliant network audio streams on Linux, OSX & Windows operating systems. Discovery and control of network devices will be implemented according (but not limited) to AES70.
 
 <a name="libraries" />
 
