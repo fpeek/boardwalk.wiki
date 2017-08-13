@@ -18,6 +18,6 @@ C/C++. Current libraries are [JUCE](https://github.com/WeAreROLI/JUCE), and [PTP
 
 Naming things is [hard](https://martinfowler.com/bliki/TwoHardThings.html).
 
-I tend to give my projects/topics a (temporary) name by random selection of a vinyl record in my collection. The issuing record label determines the project/topic name if it doesn't conflict with similar names outside the music industry. In this case [Boardwalk Records](https://en.wikipedia.org/wiki/Boardwalk_Records) was selected.
+I tend to give my projects/topics a (temporary) name by random selection of a vinyl record in my collection. The issuing record label determines the project/topic name if it doesn't conflict with similar names for the project's purpose. In this case [Boardwalk Records](https://en.wikipedia.org/wiki/Boardwalk_Records) was selected.
 
-I am not linked to these record labels nor do i officially endorse their views and strategy. It's just a way of picking a name :-)
+I am not linked to these record labels nor do I officially endorse their views and strategy. It's just a way of picking a name :-)
